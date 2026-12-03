@@ -30,7 +30,7 @@ const SECTIONS = [
   { id: 'mobile', title: 'cTrader Mobile', nav: 'Mobile', h: ['iOS and Android.', 'In your traders’ pockets.'], card: ['iOS and Android.', 'Icon, splash, login and menu.'], lead: 'Android and iOS apps with your icon, splash screen, login and in-app menu.', shots: ['10', '09'] },
   { id: 'stores', title: 'App Store & Google Play', nav: 'Stores', h: ['Listed under your name', 'in App Store and Google Play'], card: ['App Store and Google Play.', 'Listed under your name.'], lead: 'Your listing in both stores, with your name and your icon.', shots: ['11'] },
   { id: 'admin', title: 'cTrader Admin', nav: 'Admin', h: ['Your back office.', 'Your brand.'], card: ['cTrader Admin.', 'Your back office, your brand.'], lead: 'Your back office on cTrader Admin carries your brand in the splash screen, notifications, dialogs and app header.', shots: ['13', '14'] },
-  { id: 'email', title: 'Email', h: ['Every email.', 'Signed by you.'], card: ['Email.', 'Light and dark themes, signed by you.'], lead: 'Transactional emails in light and dark themes, signed with your logo.', shots: ['15'] },
+  { id: 'email', title: 'Email', h: ['Every email.', 'Signed by you.'], card: ['Email.', 'On desktop and mobile, signed by you.'], lead: 'Transactional emails on desktop and mobile, signed with your logo.', shots: ['15'] },
 ];
 
 /* ---------- local storage (IndexedDB for images, localStorage for name) ---------- */

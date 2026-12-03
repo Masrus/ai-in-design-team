@@ -674,8 +674,7 @@ window.SHOTS = {
    },
    {
     "k": "wide",
-    "bg": "dark",
-    "outline": true,
+    "bg": "light",
     "x": 544.0,
     "y": 325.0,
     "w": 174.7,
@@ -693,7 +692,7 @@ window.SHOTS = {
      "weight": 700
     },
     "size": 23.3,
-    "color": "#F2F2F2",
+    "color": "#1D1D1F",
     "align": "left"
    },
    {
@@ -707,13 +706,12 @@ window.SHOTS = {
      "weight": 600
     },
     "size": 15.1,
-    "color": "#F2F2F2",
+    "color": "#1D1D1F",
     "align": "left"
    },
    {
     "k": "wide",
-    "bg": "dark",
-    "outline": true,
+    "bg": "light",
     "x": 1037.5,
     "y": 141.4,
     "w": 161.2,
@@ -731,13 +729,12 @@ window.SHOTS = {
      "weight": 700
     },
     "size": 30.8,
-    "color": "#F2F2F2",
+    "color": "#1D1D1F",
     "align": "left"
    }
   ],
   "caption": [
-   "Light theme",
-   "Dark theme",
+   "Desktop",
    "Mobile"
   ]
  }
